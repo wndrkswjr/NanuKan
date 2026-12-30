@@ -1,0 +1,19 @@
+NanuKan (나누칸) 이용 조건 / Terms of Use
+Copyright (c) 2026 wndrkswjr
+
+[한국어]
+1. 이 버전의 나누칸은 개인과 회사 모두 무료로 사용할 수 있습니다.
+2. 사전 허락 없이 프로그램을 판매하거나, 수정해서 배포하거나, 다른 곳에 다시 올릴 수 없습니다.
+   공유할 때는 공식 GitHub 페이지 링크를 사용해 주세요.
+3. 프로그램은 있는 그대로 제공되며, 법이 허용하는 범위에서 어떠한 보증도 하지 않고
+   사용으로 생긴 손해에 대해 책임지지 않습니다.
+4. 이후 버전은 유료로 제공되거나 조건이 달라질 수 있습니다. 이미 받은 버전에는 이 조건이 계속 적용됩니다.
+
+[English]
+1. This version of NanuKan is free to use for individuals and organizations.
+2. You may not sell, modify and redistribute, or re-upload the program without permission.
+   Please share the official GitHub page link instead.
+3. The program is provided "as is", without warranty of any kind and without liability for
+   damages arising from its use, to the extent permitted by law.
+4. Later versions may be paid or have different terms. These terms continue to apply to
+   the version you already have.
